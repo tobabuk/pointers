@@ -1,0 +1,1 @@
+pointerExample.o: ../pointerExample.cpp
